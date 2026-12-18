@@ -13,6 +13,7 @@ DOMAIN-KEYWORD,tokenrouter
 
 
 # 域名后缀匹配
+DOMAIN-SUFFIX,api.nun.loc.cc
 DOMAIN-SUFFIX,agnes-ai.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,fuckopenai.mei52.com
